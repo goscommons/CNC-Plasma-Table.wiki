@@ -12,6 +12,11 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor 
 ## Historical overview and evolution
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
+
+## I put it here so I will not forget. The plasma cutting process needs clean air free of oil, parts and water vapor. The air compressors can leak oil, suck small particles, and they definitely condense water in the tank. Humidity in the compressed air shortens the life of the consumables of the torch. One way to get rig of the humidity is to install in line and air drying refrigerator unit, air filters, desiccants etc.
+The one I made is a DIY and can get the job done with a fraction of the cost comparing similar characteristics. 
+In general -more into details later-  a 4"PVC pipe right after the compressor exit -(not further downstream, but right after) filled with 1 gallon of reusable desiccant beads will keep all the moisture. The 4" diameter will slow down (bernoulli effect) the air so the beads it will have enough time to absorb the moisture. Also the cold air (due to the difference in pressure as it exits the tank) makes it easier to condense in that 4" pipe. For even better results in hot and humid climates the pipe could be installed in a refrigerator.
+
 ## References
 [FAST diagram](http://www.valueanalysis.ca/fast.php)
 
