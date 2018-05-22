@@ -1,4 +1,4 @@
-1. Move to the extends of all axes. MAke sure that there are not any obstructions (dirt in the rails, drag chains caught up somewhere, uneven Y gantry plates' location, probe cable etc) 
+1. Move all axes to the extends. MAke sure that there are not any obstructions (dirt in the rails, drag chains caught up somewhere, uneven Y gantry plates' location, probe cable etc) 
 2. Test the axes if they have accurate stepping. (They move the exact distance they supposed to) Move a specific distance and confirm with measureing tape
 3. Find out the max speed the axes move and define it in grbl and in CAM. Maybe reduce to 80%
 
