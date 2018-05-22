@@ -1,5 +1,6 @@
 1. Move all axes to the extends. MAke sure that there are not any obstructions (dirt in the rails, drag chains caught up somewhere, uneven Y gantry plates' location, probe cable etc) 
 2. Test the axes if they have accurate stepping. (They move the exact distance they supposed to) Move a specific distance and confirm with measureing tape
+2b. Put a square piece and move the torch to the corners with G-code (like G0X0Y0, G0X48, G0X0Y96,G0X48Y96 for a 48x96 sheet). Make sure that the torch is aligned with the corners. If not the X/Y axes are not square. Align them.
 3. Find out the max speed the axes move and define it in grbl and in CAM. Maybe reduce to 80%
 
 
