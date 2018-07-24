@@ -1,5 +1,5 @@
 # CNC Plasma Cutter
-![Name of the machine](https://github.com/goscommons/CNC-Torch-Table/blob/master/01_Hardware/Mechanical_Parts/img/torch-table-info.jpg)
+![Name of the machine](https://github.com/goscommons/CNC-Torch-Table/blob/master/01_Hardware/CAD/img/torch-table-info.jpg)
 ## Purpose of the machine
 Many fabricators use plasma arc cutting torches every day, either to replace or complement saws, cut-off wheels, snips, and oxyfuel rigs. Fabricators say the use of this equipment has grown because it can be used in a variety of applications, from installing heating, ventilation, air conditioning, refrigeration, and plumbing systems, to demolishing old industrial wash systems and erecting new ones, to cutting shapes to repair excavator booms or consistently cutting shapes.([Retrieved from the fabricator.com](https://www.thefabricator.com/article/plasmacutting/cut-it-out-how-fabricators-use-plasma-cutters-every-day))
 ## How the machine works
