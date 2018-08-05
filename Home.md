@@ -18,7 +18,7 @@ The one I made is a DIY and can get the job done with a fraction of the cost com
 In general -more into details later-  a 4"PVC pipe right after the compressor exit -(not further downstream, but right after) filled with 1 gallon of reusable desiccant beads will hold all the moisture. The 4" diameter will slow down (bernoulli effect) the air so the beads it will have enough time to absorb the moisture. Also the cold air (due to the difference in pressure as it exits the tank) makes it easier to condense in that 4" pipe. For even better results in hot and humid climates the pipe could be installed in a refrigerator.
 
 ## References
-[FAST diagram](http://www.valueanalysis.ca/fast.php)
-[Technological evolution of Plasma cutting] (https://www.thefabricator.com/article/plasmacutting/the-evolution-of-plasma-cutting)
+1. [FAST diagram](http://www.valueanalysis.ca/fast.php)
+2. [Technological evolution of Plasma cutting](https://www.thefabricator.com/article/plasmacutting/the-evolution-of-plasma-cutting)
 
 
